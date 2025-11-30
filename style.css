@@ -1,0 +1,167 @@
+* { box-sizing: border-box; }
+
+body { 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 24px;
+
+  /* NETFLIX DARK THEME */
+  background: #141414;
+
+  min-height: 100vh;
+  color: #ffffff;
+}
+
+h1 { 
+  color: #e50914; 
+  font-size: 2.5em;
+  margin-bottom: 12px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+  font-weight: 700;
+}
+
+h2 {
+  color: #ffffff;
+  font-size: 1.5em;
+  margin: 32px 0 16px;
+  font-weight: 600;
+}
+
+form { 
+  background: #1f1f1f;
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+form h3 {
+  margin: 0 0 16px 0;
+  color: #e50914; /* Netflix Red */
+  font-size: 1.3em;
+}
+
+input[type="text"], input[type="number"] { 
+  padding: 12px 16px;
+  margin: 6px 8px 6px 0;
+  width: 220px;
+  border: 2px solid #333;
+  background: #2c2c2c;
+  color: white;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus, input[type="number"]:focus {
+  outline: none;
+  border-color: #e50914;
+  box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.25);
+}
+
+#movie-list .movie-item { 
+  background: #1f1f1f;
+  border: none;
+  padding: 20px;
+  margin: 12px 0;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+  transition: all 0.3s ease;
+}
+
+#movie-list .movie-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+}
+
+.movie-info { 
+  max-width: 70%;
+}
+
+.movie-info h3 {
+  margin: 0 0 8px 0;
+  color: white;
+  font-size: 1.2em;
+}
+
+.movie-info p {
+  margin: 4px 0;
+  color: #b3b3b3;
+  font-size: 0.95em;
+}
+
+/* MAIN BUTTONS — NETFLIX STYLE */
+button { 
+  padding: 10px 20px;
+  margin-left: 6px;
+  cursor: pointer;
+  border-radius: 10px;
+  border: none;
+
+  background: #e50914; /* Netflix Red */
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(229, 9, 20, 0.35);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(229, 9, 20, 0.45);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* DELETE BUTTON */
+.controls { 
+  display: flex;
+  gap: 8px;
+}
+
+.controls button {
+  background: #b20710;
+  box-shadow: 0 4px 12px rgba(178, 7, 16, 0.35);
+  padding: 8px 16px;
+  font-size: 13px;
+}
+
+.controls button:hover {
+  box-shadow: 0 6px 16px rgba(178, 7, 16, 0.5);
+}
+
+/* SEARCH INPUT */
+#search-input { 
+  width: 100%;
+  padding: 14px 18px;
+  margin: 12px 0 20px 0;
+
+  border: 2px solid #333;
+  border-radius: 12px;
+  font-size: 15px;
+
+  background: #2c2c2c;
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+#search-input:focus {
+  outline: none;
+  background: #333;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+}
+
+.small { 
+  font-size: 0.9em;
+  color: rgba(255,255,255,0.85);
+  font-weight: 500;
+}

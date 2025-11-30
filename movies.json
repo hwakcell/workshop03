@@ -1,0 +1,40 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "genre": "Crime"
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "d881",
+      "title": "Future",
+      "genre": "Hacking",
+      "year": 2019
+    },
+    {
+      "id": "8eb6",
+      "title": "ChillGuy ",
+      "genre": "Crime ",
+      "year": 2022
+    },
+    {
+      "id": "bb2a",
+      "title": "Sniper",
+      "genre": "war",
+      "year": 2019
+    }
+  ]
+}
